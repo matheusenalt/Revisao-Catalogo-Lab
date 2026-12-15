@@ -1,0 +1,6 @@
+produto,descricao,ncm_ficticio,classe_ficticia
+LAB-001,Caneca de demonstração,9900.00.01,
+LAB-002,Caixa de treinamento,99000002,
+LAB-003,Suporte demonstrativo,99000002,LAB-03
+LAB-004,Amostra sem referência,99000009,
+LAB-005,Exemplo com classe divergente,99000001,LAB-03
